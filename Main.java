@@ -7,7 +7,7 @@ pipeline {
                 echo 'Cloning GitHub Repository'
 
                 git branch: 'main',
-                    url: 'https://github.com/sainadh1245/exp21.git'
+                    url: 'https://github.com/sainadh1245/exp7.git'
 
                 echo 'Compiling Java Application'
                 sh 'javac Main.java'
